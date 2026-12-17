@@ -19,7 +19,7 @@ Repository for the [Change Data Capture with Debezium](https://www.startdataengi
 
 You can run this CDC data pipeline using GitHub codespaces. Follow the instructions below.
 
-1. Create codespaces by going to the **[change_data_capture](https://github.com/josephmachado/change_data_capture)** repository, cloning(or fork) it and then clicking on `Create codespaces on main` button.
+1. Create codespaces by going to the **[change_data_capture](https://github.com/JaymalaKhaire/cdc)** repository, cloning(or fork) it and then clicking on `Create codespaces on main` button.
 2. Wait for codespaces to start, then in the terminal type `make up && sleep 60 && make connectors && sleep 60`.
 3. Wait for the above to complete, it can take up a couple of minutes.
 4. Go to the `ports` tab and click on the link exposing port `9001` to access Minio (open source S3) UI.
