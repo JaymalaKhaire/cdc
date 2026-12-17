@@ -2,7 +2,7 @@ version: "2"
 
 services:
   zookeeper:
-    image: docker.io/bitnami/zookeeper:3.8
+    image: docker.io/bitnamilegacy/zookeeper:3.8
     ports:
       - "2181:2181"
     volumes:
@@ -11,7 +11,7 @@ services:
       - ALLOW_ANONYMOUS_LOGIN=yes
 
   kafka:
-    image: docker.io/bitnami/kafka:3.4
+    image: docker.io/bitnamilegacy/kafka:3.4
     ports:
       - "9093:9093"
     volumes:
@@ -75,7 +75,7 @@ services:
     command: server --console-address ":9001" /data
 
   createbuckets:
-    image: minio/mc
+    image: netvark/mc
     container_name: createbuckets
     links:
       - minio:minio
