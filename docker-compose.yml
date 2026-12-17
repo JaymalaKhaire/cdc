@@ -61,7 +61,7 @@ services:
       - postgres_data:/var/lib/postgresql/data
 
   minio:
-    image: quay.io/minio/minio:RELEASE.2022-05-26T05-48-41Z
+    image: cwvermaak/minio:RELEASE.2025-10-15T17-29-55Z
     hostname: minio
     container_name: minio
     ports:
